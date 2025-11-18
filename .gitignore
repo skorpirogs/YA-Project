@@ -1,0 +1,47 @@
+# --- JUPYTER NOTEBOOK ---
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# --- PYTHON ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- ENVIRONMENT ---
+.env
+.env.*
+venv/
+.venv/
+env/
+ENV/
+
+# --- OS FILES ---
+.DS_Store
+Thumbs.db
+
+# --- DATA FILES (не грузим в GitHub) ---
+*.csv
+*.xlsx
+*.xls
+*.json
+*.parquet
+*.db
+*.sqlite
+
+# --- LOGS ---
+*.log
+
+# --- BACKUP FILES ---
+*.bak
+*.old
+*.orig
+
+# --- PYTHON BUILD ---
+build/
+dist/
+*.egg-info/
+
+# --- OTHER ---
+*.zip
+*.tmp
